@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi all, I'm LynnOlive
 
-<!--
-**LynnOlive/LynnOlive** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Always be shipping. Data engineer.
 
-Here are some ideas to get you started:
+**What do you do?**
+I'm a data engineer. Lifelong learner. Based in Jeddah Saudi Arabia.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What are you working on right now?**
+Learning Lua and R; Building a data pipeline.
+
+**What do you work with?**
+`PHP` · `TypeScript & React` · `Ruby` · `Python` · `Rust & Linux` · `Python & pandas`.
+
+**What do you do outside of code?**
+Enjoys tennis and hiking. Always up for a good book recommendation.
+
+**Any fun fact?**
+I once fixed a bug by deleting code.
